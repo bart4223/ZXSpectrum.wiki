@@ -1,0 +1,1 @@
+The original ZX Spectrum was rebuild by RetroGames.
