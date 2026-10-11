@@ -5,3 +5,6 @@ The original [ZX Spectrum](https://de.wikipedia.org/wiki/Sinclair_ZX_Spectrum) w
 
 # Device
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/images/The%20Spectrum.png) <br>
+
+# Joystick
+![](https://github.com/bart4223/ZXSpectrum/blob/main/images/joystick.png) <br>
