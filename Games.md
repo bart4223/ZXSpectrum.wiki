@@ -1,4 +1,4 @@
-This page contains games created using AI.
+This page contains games for two players created using AI.
 
-# Dot
+# Pong
 Coming soon...
