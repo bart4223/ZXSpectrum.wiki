@@ -1,6 +1,6 @@
 Welcome to the ZXSpectrum wiki!
 
-ZX Spectrum was one of the first famous home computers.
+[ZX Spectrum](https://de.wikipedia.org/wiki/Sinclair_ZX_Spectrum) was one of the first famous home computers.
 
 The original [ZX Spectrum](https://de.wikipedia.org/wiki/Sinclair_ZX_Spectrum) was rebuild by [RetroGames](https://retrogames.biz) as [The Spectrum](https://retrogames.biz/products/thespectrum/).
 
