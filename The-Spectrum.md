@@ -1,0 +1,1 @@
+The original [ZX Spectrum](https://de.wikipedia.org/wiki/Sinclair_ZX_Spectrum) was rebuild by [RetroGames](https://retrogames.biz) as The Spectrum.
