@@ -17,7 +17,7 @@ This page contains games created using AI.
 ## Highscores
 Player   | Score
 ---------|------
-Bart4232 | 42
+Bart4232 | 10674
 
 # Boulderdash
 Coming soon...
