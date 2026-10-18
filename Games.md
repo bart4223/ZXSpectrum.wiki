@@ -12,7 +12,7 @@ This page contains games created using AI.
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetrisSplash.png) <br>
 
 ## Field 
-![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetris.png) <br>
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetrisR6.png) <br>
 
 # Boulderdash
 Coming soon...
