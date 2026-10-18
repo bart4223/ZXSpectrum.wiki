@@ -14,5 +14,9 @@ This page contains games created using AI.
 ## Field 
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetrisR6.png) <br>
 
+Player   | Highscore
+---------|----------
+Bart2432 | 42
+
 # Boulderdash
 Coming soon...
