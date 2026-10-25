@@ -8,7 +8,7 @@
 
 # InGame
 ## First Version
-![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/boulderdash/boulderdashR0.png) <br>
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/boulderdash/boulderdashR00.png) <br>
 
 ## Extended Version
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/boulderdash/boulderdashR1.gif) <br>
