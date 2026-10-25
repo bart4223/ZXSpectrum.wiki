@@ -1,6 +1,6 @@
 [Tetris](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetris.asm) is another famous game in the world.
 
-# Splash
+# Intro
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetrisSplash.png) <br>
 
 # Field 
