@@ -7,4 +7,4 @@
 [Pong Pro](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/pongpro/pongpro.asm) s the next evolutionary step for ZX Spectrum 128K.
 
 ## Intro
-![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/pong pro/Intro.png) <br>
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/pong%20pro/Intro.png) <br>
