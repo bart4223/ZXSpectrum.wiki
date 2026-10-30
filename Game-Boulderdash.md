@@ -69,6 +69,6 @@
 ## Level 18
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/boulderdash/levels/preview/Level18.png) <br>
 
-# Highscore
-Player   | Score
----------|------
+# Hall of Fame
+Player   | Highscore
+---------|----------
