@@ -6,7 +6,7 @@
 # Field 
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/tetris/tetrisR6.png) <br>
 
-# Highscore
-Player   | Score
----------|------
+# Hall of Fame
+Player   | Highscore
+---------|----------
 Bart4223 | 10674
