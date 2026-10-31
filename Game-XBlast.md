@@ -4,6 +4,11 @@
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/xblast/XBlastR83.png) <br>
 
 # InGame
+
+##First Version
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/xblast/XBlastR2.gif) <br>
+
+## Final Version
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/xblast/XBlastR84.gif) <br>
 
 # Levels
