@@ -2,3 +2,9 @@
 
 # Intro
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/xblast/XBlastR83.png) <br>
+
+# InGame
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/xblast/XBlastR2.gif) <br>
+
+# Levels
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/xblast/XBlastR82.png) <br>
