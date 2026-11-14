@@ -6,7 +6,7 @@
 # InGame
 
 ## One Player Version
-![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/asteroids/AsteroidsR9.png) <br>
+![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/asteroids/AsteroidsR9.gif) <br>
 
 ## Two Player Version
 ![](https://github.com/bart4223/ZXSpectrum/blob/main/src/asm/projects/asteroids/AsteroidsR10.gif) <br>
